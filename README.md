@@ -59,3 +59,4 @@ python spam.py
 * [Matplotlib](https://matplotlib.org/)
 * [Seaborn](https://seaborn.pydata.org/)
 
+![House Price Plot](plot.jpeg)
